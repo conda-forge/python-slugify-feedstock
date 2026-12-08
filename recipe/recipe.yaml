@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "9.2.0"
+  version: "9.2.1"
   python_check_max: "3.15"
   summary: A Python slugify application that also handles Unicode
   cov_run: coverage run --source=slugify --branch --append
@@ -13,7 +13,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/python-slugify/python_slugify-${{ version }}.tar.gz
-  sha256: cee32948083476013804de1667724fb1362dacb71e47b1d5d92adf8db6ee3298
+  sha256: 6fc4952279d6f757f4d1a3f4818a2a712d17aeaa38e5123a44bda56df81fe37c
 
 build:
   number: 0
